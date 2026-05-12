@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="continer">
+      <div class="box_form on">
+        <div class="header">
+          <h2>Login Form</h2>
+          <div class="btn">
+            <button onclick="cilicHandeler(this)" class="activ">Login</button>
+            <button onclick="cilicHandeler(this)">Singup</button>
+          </div>
+          <div class="form">
+            <form action="">
+              <div class="input">
+                <input type="email" placeholder="Email Address" />
+                <input type="password" placeholder="Password" />
+              </div>
+              <div class="link">
+                <a href="">Forgot Password?</a>
+              </div>
+              <div class="submit">
+                <button type="submit">Login</button>
+              </div>
+              <div class="link">
+                <p>Not a Member? <a href="*">Singup new</a></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="box_form ">
+        <div class="header">
+          <h2>Singup Form</h2>
+          <div class="btn">
+            <button onclick="cilicHandeler(this)">Login</button>
+            <button onclick="cilicHandeler(this)" class="activ">Singup</button>
+          </div>
+          <div class="form">
+            <form action="">
+              <div class="input">
+                <input type="email" placeholder="Email Address" />
+                <input type="password" placeholder="Password" />
+                <input type="password" placeholder="Confirm Password" />
+              </div>
+
+              <div class="submit">
+                <button type="submit">Singup</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
